@@ -1,0 +1,8 @@
+[package]
+name = "guardian-comun"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+dotenvy = "0.15"
+rand = "0.8"

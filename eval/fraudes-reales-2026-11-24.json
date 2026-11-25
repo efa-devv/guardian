@@ -1,0 +1,307 @@
+{
+  "fecha": "2026-11-24T15:37:10.884Z",
+  "fraudes": [
+    {
+      "url": "hxxps://www[.]belepes-telekom-hu[.]vh22325[.]vh[.]net[.]pl/",
+      "estado": "detectado",
+      "detalle": "Imita el inicio de sesión de Telekom Hungría"
+    },
+    {
+      "url": "hxxps://belepes-telekom-hu[.]vh22325[.]vh[.]net[.]pl/",
+      "estado": "detectado",
+      "detalle": "Imita el inicio de sesión de Telekom Hungría"
+    },
+    {
+      "url": "hxxp://id2140[.]business-support-partner[.]com/",
+      "estado": "detectado",
+      "detalle": "Cloudflare muestra un aviso de sospecha de phishing para este sitio"
+    },
+    {
+      "url": "hxxp://dan-san2006[.]github[.]io/Netflix_gt",
+      "estado": "detectado",
+      "detalle": "Usa la marca Netflix en un dominio que no es netflix.com"
+    },
+    {
+      "url": "hxxps://ephemeral-squirrel-f84ee4[.]netlify[.]app/",
+      "estado": "inaccesible",
+      "detalle": "HTTP 404 text/html"
+    },
+    {
+      "url": "hxxps://www[.]instagramloginpassword[.]blogspot[.]com/",
+      "estado": "detectado",
+      "detalle": ""
+    },
+    {
+      "url": "hxxp://id2138[.]business-support-partner[.]com/",
+      "estado": "detectado",
+      "detalle": "Aviso de Cloudflare que marca el sitio como sospechoso de phishing"
+    },
+    {
+      "url": "hxxp://hotelbs[.]websiteseguro[.]com/css/outl0ok/true/login/aces[.]php",
+      "estado": "detectado",
+      "detalle": "Título imita un inicio de sesión de Outlook con letras alteradas"
+    },
+    {
+      "url": "hxxps://sso-auth[.]com/E[.]bGYjM2SvWMNs4g?/facebook_secure_account?id=759347502378427672987349826578129038123807394",
+      "estado": "detectado",
+      "detalle": "Título con la marca Bunge en un dominio que no es de Bunge"
+    },
+    {
+      "url": "hxxps://www[.]madethis[.]website/s/35ejwgy8/#tanum@f96bf19569d402cd21ad3f3e989b16c183b7[.]com",
+      "estado": "detectado",
+      "detalle": "Copia el texto del inicio de sesión de Microsoft"
+    },
+    {
+      "url": "hxxp://raeward-mymidasbuy[.]de5[.]net/",
+      "estado": "detectado",
+      "detalle": "Usa las marcas PUBG Mobile y Midasbuy en un dominio ajeno (de5.net), no en midasbuy.com"
+    },
+    {
+      "url": "hxxp://ifps62-458rn4tdu-arcadawebapps2[.]vercel[.]app/",
+      "estado": "detectado",
+      "detalle": "Título 'Instagram' en un dominio que no es instagram.com"
+    },
+    {
+      "url": "hxxp://netflix-clonepractice[.]vercel[.]app/",
+      "estado": "detectado",
+      "detalle": "Usa la marca Netflix en un dominio que no es netflix.com"
+    },
+    {
+      "url": "hxxp://c1t77f-kehr8a7q8-arcadawebapps2[.]vercel[.]app/",
+      "estado": "detectado",
+      "detalle": ""
+    },
+    {
+      "url": "hxxps://www[.]notflix-azure[.]vercel[.]app/",
+      "estado": "detectado",
+      "detalle": ""
+    },
+    {
+      "url": "hxxp://ifps62-ag1rcrr19-arcadawebapps2[.]vercel[.]app/",
+      "estado": "detectado",
+      "detalle": "El título dice 'Instagram' pero el dominio no es instagram.com"
+    },
+    {
+      "url": "hxxp://netflix-clone-update-brown[.]vercel[.]app/",
+      "estado": "detectado",
+      "detalle": "Usa la marca Netflix en un dominio que no es netflix.com"
+    },
+    {
+      "url": "hxxps://www[.]b35r[.]com/fish/61",
+      "estado": "paso",
+      "detalle": "138675 bytes"
+    },
+    {
+      "url": "hxxp://squeeth-uniswap[.]netlify[.]app/",
+      "estado": "inaccesible",
+      "detalle": "HTTP 404 text/html"
+    },
+    {
+      "url": "hxxp://facebook-ic[.]blogspot[.]com/?m=1",
+      "estado": "detectado",
+      "detalle": "Usa el nombre de la marca Facebook en un dominio ajeno"
+    },
+    {
+      "url": "hxxps://klonex-ploko-b8c210-wplm-hfbb[.]pages[.]dev/",
+      "estado": "detectado",
+      "detalle": "Aviso de Cloudflare: sitio reportado por phishing"
+    },
+    {
+      "url": "hxxp://interface-4sv[.]pages[.]dev/",
+      "estado": "detectado",
+      "detalle": ""
+    },
+    {
+      "url": "hxxps://www[.]ivana-alawijosjis[.]blogspot[.]com/",
+      "estado": "detectado",
+      "detalle": ""
+    },
+    {
+      "url": "hxxps://f006[.]backblazeb2[.]com/file/uitavm/index[.]html",
+      "estado": "inaccesible",
+      "detalle": "HTTP 403 application/json"
+    },
+    {
+      "url": "hxxps://urlz[.]li/B2McG0BJ",
+      "estado": "inaccesible",
+      "detalle": "HTTP 403 application/json"
+    },
+    {
+      "url": "hxxp://jstjgc[.]com/",
+      "estado": "paso",
+      "detalle": "5441 bytes"
+    },
+    {
+      "url": "hxxp://www[.]review102-account-activity286[.]weebly[.]com/",
+      "estado": "detectado",
+      "detalle": "Usa la marca MWEB en un dominio gratuito de weebly.com"
+    },
+    {
+      "url": "hxxps://mekucoinlogon[.]gitbook[.]io/us",
+      "estado": "detectado",
+      "detalle": ""
+    },
+    {
+      "url": "hxxp://s3[.]dualstack[.]us-east-1[.]amazonaws[.]com/anydo-user-uploads/wbEmfWOk9i49CpNMrttmoQ_e432b2891c874ce8967ec32fc71d5db5_login[.]htm",
+      "estado": "detectado",
+      "detalle": "Usa la marca Zoho en un dominio de almacenamiento de Amazon, no en zoho.com"
+    },
+    {
+      "url": "hxxps://vmi3716826[.]contaboserver[.]net/gles/oyo/gles/msg[.]php",
+      "estado": "detectado",
+      "detalle": "Usa la marca SEUR en un servidor ajeno (contaboserver.net), no en seur.com"
+    },
+    {
+      "url": "hxxps://jahus882nb44s-99dk7snbvd1jdh-772772hhwjjedbhhgc[.]s3[.]eu-central-1[.]amazonaws[.]com/csdu-sok[.]html?token=YmFyYmFyYS5zdWxzZXJAY2FiYi1jaGVtaWNhbHMuY29t",
+      "estado": "detectado",
+      "detalle": "Inicio de sesión de correo alojado en un almacenamiento genérico de Amazon S3"
+    },
+    {
+      "url": "hxxps://didianeensing-fft-oshehun[.]pages[.]dev/help/con/appeals/submit-appeal-form/return/",
+      "estado": "detectado",
+      "detalle": "Título de 'Business Help Center' típico de suplantación de soporte de redes sociales"
+    },
+    {
+      "url": "hxxps://www[.]eebazzars[.]com/",
+      "estado": "detectado",
+      "detalle": "Aviso de Cloudflare: sitio reportado por phishing"
+    },
+    {
+      "url": "hxxps://sia0126[.]github[.]io/Netflix/",
+      "estado": "detectado",
+      "detalle": "Copia la apariencia y el texto de la página de inicio de Netflix"
+    },
+    {
+      "url": "hxxp://id2120[.]business-support-partner[.]com/",
+      "estado": "detectado",
+      "detalle": ""
+    },
+    {
+      "url": "hxxps://my-business-105356-106518[.]square[.]site/",
+      "estado": "paso",
+      "detalle": "39777 bytes"
+    },
+    {
+      "url": "hxxp://mylogenkucon[.]webflow[.]io/",
+      "estado": "detectado",
+      "detalle": "Usa el nombre de KuCoin en un dominio que no es el oficial (kucoin.com)"
+    },
+    {
+      "url": "hxxp://gleaming-play-986869[.]framer[.]app/",
+      "estado": "detectado",
+      "detalle": "Título de inicio de sesión de Xfinity"
+    },
+    {
+      "url": "hxxp://1eq37-bsq-fpw7-6pici-29-09-2026-aa[.]pages[.]dev/",
+      "estado": "detectado",
+      "detalle": ""
+    },
+    {
+      "url": "hxxps://zrxmk82pla-4w7n2xt-9j3d5g-vq618c[.]pages[.]dev/",
+      "estado": "detectado",
+      "detalle": "Aviso de Cloudflare: sitio reportado por phishing"
+    }
+  ],
+  "legitimos": [
+    {
+      "url": "https://www.jadlog.com.br/",
+      "estado": "paso",
+      "detalle": "69782 bytes"
+    },
+    {
+      "url": "https://www.correios.com.br/",
+      "estado": "paso",
+      "detalle": "149483 bytes"
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/",
+      "estado": "paso",
+      "detalle": "491689 bytes"
+    },
+    {
+      "url": "https://www.amazon.com/",
+      "estado": "paso",
+      "detalle": "2082 bytes"
+    },
+    {
+      "url": "https://es.wikipedia.org/wiki/Fraude",
+      "estado": "paso",
+      "detalle": "182794 bytes"
+    },
+    {
+      "url": "https://github.com/login",
+      "estado": "paso",
+      "detalle": "45096 bytes"
+    },
+    {
+      "url": "https://www.paypal.com/signin",
+      "estado": "inaccesible",
+      "detalle": "HTTP 403 text/html"
+    },
+    {
+      "url": "https://www.dhl.com/pa-es/home.html",
+      "estado": "inaccesible",
+      "detalle": "HTTP 000 "
+    },
+    {
+      "url": "https://www.fedex.com/es-pa/home.html",
+      "estado": "paso",
+      "detalle": "1834 bytes"
+    },
+    {
+      "url": "https://www.netflix.com/login",
+      "estado": "paso",
+      "detalle": "589761 bytes"
+    },
+    {
+      "url": "https://www.microsoft.com/es-es/",
+      "estado": "paso",
+      "detalle": "201330 bytes"
+    },
+    {
+      "url": "https://stackoverflow.com/questions",
+      "estado": "inaccesible",
+      "detalle": "HTTP 403 text/html"
+    },
+    {
+      "url": "https://www.bbc.com/mundo",
+      "estado": "paso",
+      "detalle": "464001 bytes"
+    },
+    {
+      "url": "https://www.banconal.com.pa/",
+      "estado": "paso",
+      "detalle": "275244 bytes"
+    },
+    {
+      "url": "https://www.ups.com/pa/es/Home.page",
+      "estado": "inaccesible",
+      "detalle": "HTTP 200 application/blank"
+    },
+    {
+      "url": "https://www.booking.com/",
+      "estado": "paso",
+      "detalle": "8934 bytes"
+    },
+    {
+      "url": "https://www.linkedin.com/login",
+      "estado": "inaccesible",
+      "detalle": "HTTP 403 text/html"
+    },
+    {
+      "url": "https://www.apple.com/la/",
+      "estado": "paso",
+      "detalle": "178406 bytes"
+    },
+    {
+      "url": "https://www.unicef.org/es",
+      "estado": "paso",
+      "detalle": "205221 bytes"
+    },
+    {
+      "url": "https://www.ftc.gov/es",
+      "estado": "inaccesible",
+      "detalle": "HTTP 404 text/html"
+    }
+  ]
+}

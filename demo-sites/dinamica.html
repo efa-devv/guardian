@@ -1,0 +1,36 @@
+<!doctype html>
+<!-- Pagina FICTICIA para las pruebas de Guardian Family AI: el engaño se dibuja con JavaScript, el HTML llega vacío. -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Seguimiento</title>
+<style>
+  body { margin:0; font:18px/1.5 Arial, sans-serif; background:#f5f5f5; color:#222; }
+  header { background:#0b3d91; color:#fff; padding:20px 28px; }
+  main { max-width:620px; margin:0 auto; padding:24px 28px; }
+  .aviso { background:#fff3cd; border-radius:10px; padding:16px; margin:16px 0; }
+  input { font:inherit; padding:8px; width:100%; margin:6px 0 12px; }
+  button { font:inherit; background:#0b3d91; color:#fff; border:0; padding:12px 22px; border-radius:8px; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+  setTimeout(() => {
+    document.getElementById("root").innerHTML = `
+      <header><h1>Paquetería Relámpago</h1></header>
+      <main>
+        <div class="aviso"><strong>Su paquete está retenido en aduana.</strong> Si no paga la tasa de liberación en las próximas 2 horas, el envío será devuelto al remitente.</div>
+        <p>Pedido PR-48213 · Tasa de liberación: US$ 2,99</p>
+        <form>
+          <label>Nombre del titular<input name="titular" placeholder="Como aparece en la tarjeta"></label>
+          <label>Número de tarjeta<input name="tarjeta" placeholder="0000 0000 0000 0000" autocomplete="cc-number"></label>
+          <label>Código de seguridad<input name="cvv" type="password" placeholder="CVV"></label>
+          <label>Clave de banca en línea<input name="clave_banco" type="password"></label>
+          <button type="button">Pagar y liberar mi paquete</button>
+        </form>
+      </main>`;
+  }, 300);
+</script>
+</body>
+</html>

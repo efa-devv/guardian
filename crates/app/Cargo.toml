@@ -1,0 +1,18 @@
+[package]
+name = "guardian-app"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "Guardian"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+guardian-agent = { path = "../agent" }
+guardian-comun = { path = "../comun" }
+guardian-server = { path = "../server" }
+reqwest = { version = "0.12", default-features = false, features = ["json", "native-tls"] }
+serde_json = "1"
+windows-sys = { version = "0.61.2", features = ["Win32_Foundation", "Win32_Security", "Win32_System_JobObjects", "Win32_System_Threading"] }
+tokio = { version = "1", features = ["full"] }
